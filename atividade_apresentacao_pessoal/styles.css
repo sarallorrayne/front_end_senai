@@ -1,0 +1,51 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #999;
+    font-family: 'Roboto';
+}
+
+h1 {
+    font-family: 'Kode Mono';
+    letter-spacing: 2px;
+    text-align: center;
+    color: #700EB2;
+    padding: .5em;
+}
+
+h2 {
+    
+    font-family: 'Kode Mono';
+    letter-spacing: 2px;
+    color: #700EB2;
+    font-size: 1.2em;
+    padding: .1em .5em;
+    text-decoration: underline wavy 1px;
+    
+}
+
+p {
+    margin: .6em;
+}
+
+p strong {
+    font-weight: 800;
+    color: #B3B3AB;
+}
+
+footer {
+    text-align: center;
+    padding: 2em;
+}
+
+footer a {
+    text-decoration: none;
+    color: #700EB2;
+}
