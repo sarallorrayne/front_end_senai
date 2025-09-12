@@ -1,0 +1,30 @@
+body {
+    font-family: 'Roboto';
+}
+
+h1 {
+    text-align: center;
+}
+
+a {
+    color: rgb(149, 110, 185);
+    text-decoration: underline wavy 0.1px;
+}
+
+nav {
+    font-size: 1.5em;
+    margin: .1em;
+}
+
+.menu {
+    margin: 0;
+    padding: 2em;
+}
+
+p {
+    margin: -.1em 0 1em 0;
+}
+
+.aprenda-mais {
+    margin: 2em 0 2em 0;
+}
